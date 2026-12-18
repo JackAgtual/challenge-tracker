@@ -1,4 +1,4 @@
-FROM dhi.io/node:26.14.0-alpine3.24
+FROM dhi.io/node:26.15.1-alpine3.24
 
 WORKDIR /app
 
